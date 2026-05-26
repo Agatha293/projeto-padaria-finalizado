@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pão quentinho, doces e cafés artesanais.">
+  <title>🥖 Padaria Forno Dourado</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Ícones (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-Svf0H+8pVJv1kz8cG8f5bJZb4gVdC5c8V9f0eV2wS8VZk3m2b8dWw2mQn+0m3o1r8fT6Gd6G4l5vWz3k7t5lA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="img-padaria.jpg" class="logo" aria-label="🥖 Padaria Forno Dourado — página inicial">🥖 Padaria Forno Dourado</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    
+
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">🥖Padaria Forno Dourado</h1>
+        <p class="lead">Padaria artesanal com pães frescos, cafés especiais e sabores sofisticados diariamente.</p>
+        <a class="btn" href="#cardapio">Ver cardápio</a>
+      </div>
+    </section>
+<div class="carousel-container">
+
+    <!-- Slide 1 -->
+    <div class="slide fade">
+        <img src="img/img-logotipo.png" alt="Promoção 1">
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide fade">
+        <img src="img/img-padariasuco.png" alt="Promoção 2">
+        <div class="caption">Sucos naturais a todo momento!!</div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide fade">
+        <img src="img/img-bolos.png" alt="Promoção 3">
+        <div class="caption">Bolos quentinhos feitos no dia</div>
+    </div>
+
+     <!-- Slide 4 -->
+    <div class="slide fade">
+        <img src="img/img-cafeselanches.png" alt="Promoção 3">
+        <div class="caption">Pães e lanches deliciosos.</div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide fade">
+        <img src="img/img-frios.png" alt="Promoção 3">
+        <div class="caption">Frios de melhor qualidade.</div>
+    </div>
+
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+
+<!-- Pontos indicativos -->
+<div class="dots-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+</div>
+
+<!-- Script no final do body, depois do HTML carregar -->
+<script src="js/carosel.js"></script>
+    <section id="sobre" class="section" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="card">
+          <div class="box">
+            <h2 id="sobre-title">Sobre nós</h2>
+        <p>Desde 1998, a Forno Dourado carrega a tradição de transformar ingredientes selecionados em momentos de puro carinho. Nossa essência nunca mudou: queremos que você sinta o conforto de um café na casa da avó, com aquele cheirinho inconfundível de bolo saindo do forno e café coado na hora que remete às melhores lembranças da infância.
+
+Para acompanhar o ritmo dos novos tempos, a padaria se modernizou, investindo em agilidade e equipamentos de alta qualidade. No entanto, a tecnologia serve apenas para garantir que o nosso pão esteja sempre crocante e o pão de queijo sempre macio. Na Forno Dourado, o segredo do sabor continua sendo a receita antiga, feita com paciência e amor, para que cada cliente leve para casa não apenas um produto de qualidade, mas um pouquinho de conforto no peito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section section--alt" aria-labelledby="cardapio-title">
+      <div class="container">
+        <div class="box">
+        <h2 id="cardapio-title">Cardápio</h2>
+        <ul class="cards" id="lista-itens" aria-live="polite">
+          <!-- Itens injetados via JS a partir de js/dados.js -->
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section" aria-labelledby="contato-title">
+      <div class="container">
+        <h2 id="contato-title">Fale com a gente</h2>
+        <form class="form" novalidate aria-describedby="form-help">
+          <p id="form-help" class="muted">Os campos marcados com * são obrigatórios.</p>
+
+          <div class="field">
+            <label for="nome">Nome *</label>
+            <input id="nome" name="nome" type="text" required autocomplete="name" aria-required="true">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail *</label>
+            <input id="email" name="email" type="email" required autocomplete="email" aria-required="true">
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Enviar</button>
+          <p id="form-status" role="status" class="form-status"></p>
+        </form>
+      </div>
+      <!-- Botão Flutuante do WhatsApp -->
+<a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Padaria%20Forno%20Dourado%20%F0%9F%98%8A" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+    </section>
+  </main>
+
+  <!-- Carrinho de compras -->
+  <button id="cart-open" class="cart-open" type="button" aria-haspopup="dialog" aria-controls="cart-drawer" aria-expanded="false">
+    🛒 Carrinho <span id="cart-count" class="cart-count" aria-label="Quantidade de itens no carrinho">0</span>
+  </button>
+
+  <div id="cart-overlay" class="cart-overlay" hidden></div>
+
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-header">
+      <h2 id="cart-title">Seu carrinho</h2>
+      <button id="cart-close" class="cart-close" type="button" aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <div class="cart-body">
+      <ul id="cart-items" class="cart-items" aria-live="polite"></ul>
+
+      <div class="cart-summary">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cart-total">R$ 0,00</strong>
+        </div>
+
+        <div class="cart-actions">
+          <button id="cart-clear" class="btn btn-ghost" type="button">Limpar</button>
+          <button id="cart-checkout" class="btn" type="button">Finalizar compra</button>
+        </div>
+
+        <p id="cart-status" class="cart-status" role="status"></p>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer" role="contentinfo">
+
+    <div class="container">
+      <p>© <span id="ano"></span> Padaria Forno Dourado. 
+        Site desenvolvido por: Script Sisters. Feito por Ágatha Lourdes dos Anjos Duarte - Curso de Web Design· Vocação.</p>
+
+      </div>
+<h1>Siga-nos no Instagram</h1>
+<a href="https://www.instagram.com/vocacao.oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Padaria Forno Dourado" class="instagram-link">
+<svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" role="img" focusable="false">
+  <path fill="currentColor" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9z"/>
+  <path fill="currentColor" d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+  <path fill="currentColor" d="M17.5 6.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+</svg>
+</a>
+  </footer>
+
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
